@@ -1,0 +1,21 @@
+erDiagram
+    CATEGORIAS ||--o{ PRODUTOS : classifica
+    PRODUTOS ||--|| ESTOQUE : possui
+    PRODUTOS ||--o{ MOVIMENTACOES_ESTOQUE : movimenta
+    USUARIOS ||--o{ MOVIMENTACOES_ESTOQUE : registra
+    CLIENTES o|--o{ VENDAS : realiza
+    USUARIOS ||--o{ VENDAS : atende
+    VENDAS ||--|{ ITENS_VENDA : contem
+    PRODUTOS ||--o{ ITENS_VENDA : vendido
+    FORNECEDORES ||--o{ FORNECEDOR_PRODUTO : fornece
+    PRODUTOS ||--o{ FORNECEDOR_PRODUTO : adquirido
+    FORNECEDORES ||--o{ PEDIDOS_COMPRA : recebe
+    USUARIOS ||--o{ PEDIDOS_COMPRA : cria
+    PEDIDOS_COMPRA ||--|{ ITENS_PEDIDO_COMPRA : contem
+    PRODUTOS ||--o{ ITENS_PEDIDO_COMPRA : comprado
+    PROMOCOES ||--o{ PROMOCAO_PRODUTO : abrange
+    PRODUTOS ||--o{ PROMOCAO_PRODUTO : participa
+    KITS ||--|{ ITENS_KIT : compoe
+    PRODUTOS ||--o{ ITENS_KIT : componente
+    KITS o|--o{ ITENS_VENDA : vendido
+    USUARIOS o|--o{ AUDITORIA : registra
